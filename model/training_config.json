@@ -1,0 +1,23 @@
+{
+  "model": "Qwen/Qwen3.5-2B",
+  "hyperparams": {
+    "base_model_size": "2B",
+    "n_epochs": 2,
+    "batch_size": "max",
+    "learning_rate": 0.00001,
+    "lora": true,
+    "lora_r": 16,
+    "lora_alpha": 32,
+    "lora_dropout": 0,
+    "lora_trainable_modules": "k_proj,up_proj,o_proj,q_proj,down_proj,v_proj,gate_proj",
+    "lr_scheduler_type": "cosine",
+    "min_lr_ratio": 0.1,
+    "scheduler_num_cycles": 0.5,
+    "warmup_ratio": 0.03,
+    "max_grad_norm": 1,
+    "weight_decay": 0,
+    "n_evals": 5,
+    "training_method": "sft",
+    "train_on_inputs": false
+  }
+}

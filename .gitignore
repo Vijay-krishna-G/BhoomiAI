@@ -1,0 +1,52 @@
+﻿# Virtual environments
+.venv/
+venv/
+
+# Secrets and credentials
+.env
+.env.*
+.streamlit/secrets.toml
+kaggle.json
+*credentials*.json
+*secrets*.json
+*.pem
+*.key
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Model weights
+*.tgz
+*.zip
+*.safetensors
+*.bin
+*.pt
+*.gguf
+
+# Temporary files
+*.log
+*.tmp
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Additional credential protection
+.env*
+!.env.example
+.streamlit/secrets.toml
+secrets.toml
+credentials.json
+kaggle.json
+*.token
+*.pfx
+*.p12
+*.keystore
+
+# Datasets pending redistribution permission
+dataset/raw/
+dataset/processed/
+evaluation/*.csv
+evaluation/*.jsonl
+results/eval_prompts.jsonl
