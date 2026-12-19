@@ -29,6 +29,42 @@ Bhoomi AI addresses these challenges through specialized, context-aware artifici
 - English, Malayalam, and Hindi language support
 - Automatic language detection and manual language selection
 
+## Application Screenshots
+
+### Bhoomi AI — WasteWise
+
+![Bhoomi AI](screenshots/BhoomiAI_WasteWise.png)
+
+### Live Application
+
+![Homepage](screenshots/02_live_homepage.png)
+
+### Multilingual Waste Classification
+
+| English | Malayalam | Hindi |
+|---|---|---|
+| ![English](screenshots/03_english_classification.png) | ![Malayalam](screenshots/04_malayalam_classification.png) | ![Hindi](screenshots/05_hindi_classification.png) |
+
+### Safety and Context-Aware Analysis
+
+| Hazardous Waste | Ambiguity Handling |
+|---|---|
+| ![Hazardous Waste](screenshots/06_hazardous_waste.png) | ![Clarification](screenshots/07_ambiguity_clarification.png) |
+
+### Reuse and Repair Recommendations
+
+![Reuse and Repair](screenshots/08_reuse_and_repair.png)
+
+### AutoScientist Model Training
+
+![Model Training](screenshots/09_autoscientist_training.png)
+
+### Dataset Quality Validation
+
+![Dataset Validation](screenshots/10_dataset_validation.png)
+
+The dataset audit identifies remaining safety and formatting limitations. These results represent dataset quality checks, not measured model accuracy.
+
 ## Project Links
 
 | Resource | Link |
